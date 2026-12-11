@@ -102,3 +102,4 @@ This project is licensed under the [MIT License](LICENSE).
 ---
 
 <p align="center"><b>Made with ❤️ by <a href="https://github.com/Bhavik0702">Bhavik0702</a></b></p>
+[![Architecture diagram of bhavik0702/lifeflow-ai](https://gitdiagram.com/bhavik0702/lifeflow-ai/diagram.png)](https://gitdiagram.com/bhavik0702/lifeflow-ai?utm_source=readme&utm_medium=picture)

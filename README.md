@@ -1,5 +1,5 @@
 <!-- LifeFlow-Ai -->
-
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/bhavik0702/lifeflow-ai?utm_source=readme&utm_medium=badge)
 <h1 align="center">LifeFlow-Ai 🚀</h1>
 <p align="center">
   <img src="https://img.shields.io/github/stars/Bhavik0702/LifeFlow-Ai?style=social" alt="GitHub Stars">
